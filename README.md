@@ -2,7 +2,7 @@
 
 ## Hi, my name is Laura! :relaxed:
 
-I am currently studying software engineering at Zagreb University of Applied Sciences, I am in my first year of a graduate program.. :computer:
+I am currently studying software engineering at Zagreb University of Applied Sciences, I am in my first year of a graduate program. :computer:
 
 
 ## Tools that I have used and learned:
